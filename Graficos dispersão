@@ -1,6 +1,6 @@
 import seaborn #E o responsável pelo design do gráfico
-import numpy #
-import matplotlib #
+import numpy # biblioteca de código aberto destinada a realizar operações em arrays multidimensionais
+import matplotlib # usado para ensinar programação e visualização de dados
 
 #Dados
 x = numpy.random.normal(size=100)
