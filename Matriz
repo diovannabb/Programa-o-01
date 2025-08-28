@@ -1,0 +1,6 @@
+import numpy as np
+# Matriz 1: Dimensão 2x3
+matriz1 = np.array ([[2,5,0], [4,1,8]])
+# Exibindo as matrizes
+print("Matriz 1:")
+print(matriz1)
